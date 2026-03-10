@@ -51,7 +51,7 @@ public class Main {
                     String modeloCamion = pd.pedirCadena("Ingrese el modelo del camión: ");
                     int anioCamion = pd.pedirEntero("Ingrese el año del camión: ", 1886, 2026);
                     double precioCamion = pd.pedirDecimal("Ingrese el precio del camión: $");
-                    int cargaCamion = pd.pedirEntero("Ingrese la capacidad de carga (kg): ", 100, 50000);
+                    int cargaCamion = pd.pedirEntero("Ingrese la capacidad de carga (kg): ", 100, 75500);
                     int ejesCamion = pd.pedirEntero("Ingrese el número de ejes: ", 2, 10);
                     
                     // Crear objeto Camion.
