@@ -18,4 +18,19 @@ public class Auto extends Vehiculo {
     public void mostrarPuertas() {
         System.out.println("Número de puertas: " + this.numeroPuertas);
     }
+
+    // Getters y Setters.
+    public int getNumeroPuertas() {
+        return numeroPuertas;
+    }
+    public void setNumeroPuertas(int numeroPuertas) {
+        this.numeroPuertas = numeroPuertas;
+    }
+
+    public String getTipoCombustible() {
+        return tipoCombustible;
+    }
+    public void setTipoCombustible(String tipoCombustible) {
+        this.tipoCombustible = tipoCombustible;
+    }
 }

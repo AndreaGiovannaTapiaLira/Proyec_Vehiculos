@@ -18,4 +18,19 @@ public class Camion extends Vehiculo {
     public void mostrarCapacidad() {
         System.out.println("Capacidad de carga: " + this.capacidadCarga + " kg.");
     }
+
+    // Getters y Setters.
+    public int getCapacidaddeCarga() {
+        return capacidadCarga;
+    }
+    public void setCapacidaddeCarga(int capacidadCarga) {
+        this.capacidadCarga = capacidadCarga;
+    }
+
+    public int getNumerodeEjes() {
+        return numeroEjes;
+    }
+    public void setNumerodeEjes(int numeroEjes) {
+        this.numeroEjes = numeroEjes;
+    }
 }
