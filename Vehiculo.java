@@ -32,7 +32,7 @@ public class Vehiculo {
         System.out.println("Precio: $" + this.precio);
     }
     public void encender() {
-        System.out.println("\nEl vehículo " + this.marca + " ha sido encendido correctamente");
+        System.out.println("\nEl vehículo " + this.marca + " ha sido encendido correctamente.");
     }
     public void aplicarDescuento() {
         this.precio *= 0.9;
