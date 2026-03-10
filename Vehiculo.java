@@ -23,7 +23,7 @@ public class Vehiculo {
         totalVehiculos++;
     }
 
-    // Métodos
+    // Métodos.
     public void mostrarInfo() {
         System.out.println("\n--- DATOS DEL VEHÍCULO ---");
         System.out.println("Marca: " + this.marca);
@@ -39,7 +39,7 @@ public class Vehiculo {
         System.out.println("¡Descuento del 10% aplicado! Nuevo precio: $" + this.precio);
     }
 
-    // Getters y Setters
+    // Getters y Setters.
     public String getMarca() {
         return marca;
     }

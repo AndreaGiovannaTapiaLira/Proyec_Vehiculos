@@ -1,6 +1,6 @@
 public class Auto extends Vehiculo {
 
-    // Atributos protected
+    // Atributos protected.
     protected int numeroPuertas;
     protected String tipoCombustible;
 
@@ -9,5 +9,13 @@ public class Auto extends Vehiculo {
         super(marca, modelo, anio, precio);
         this.numeroPuertas = numeroPuertas;
         this.tipoCombustible = tipoCombustible;
+    }
+
+    // Métodos específicos.
+    public void tocarClaxon() {
+        System.out.println("El auto " + getMarca() + " toca el claxon: ¡BEEP BEEP!");
+    }
+    public void mostrarPuertas() {
+        System.out.println("Número de puertas: " + this.numeroPuertas);
     }
 }
