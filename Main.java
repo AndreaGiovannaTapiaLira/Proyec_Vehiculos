@@ -69,6 +69,15 @@ public class Main {
                         camion.aplicarDescuento();
                     }
                     break;
+                case 3:
+                    // Mostrar total de vehículos.
+                    System.out.println("\n=====================================");
+                    System.out.println("Total de vehículos creados: " + Vehiculo.totalVehiculos);
+                    System.out.println("=====================================");
+                    break;
+                case 4:
+                    System.out.println("\n¡Chau! :)");
+                    break;       
                 }
         }while (opcion != 4);
     }
